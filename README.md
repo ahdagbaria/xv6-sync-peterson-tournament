@@ -27,7 +27,8 @@ make qemu
 ```
 
 Then in the xv6 shell:
-​```
+
+​```bash
 $ petersontest      # two-process Peterson lock test
 $ tournament 16     # tournament tree with 16 processes
 ​```
